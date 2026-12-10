@@ -1,0 +1,1766 @@
+{
+  "I1_50k": {
+    "category": "Toys_and_Games",
+    "total_reviews": 50000,
+    "sentiment_counts": [
+      2796,
+      10379,
+      36825
+    ],
+    "confusion_matrix": [
+      [
+        1221,
+        1166,
+        1087
+      ],
+      [
+        513,
+        950,
+        1742
+      ],
+      [
+        1062,
+        8263,
+        33996
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.7233,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.4367,
+          "recall": 0.3515,
+          "f1": 0.3895,
+          "support": 3474
+        },
+        "Neutral": {
+          "precision": 0.0915,
+          "recall": 0.2964,
+          "f1": 0.1399,
+          "support": 3205
+        },
+        "Positiva": {
+          "precision": 0.9232,
+          "recall": 0.7847,
+          "f1": 0.8484,
+          "support": 43321
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "like",
+        15783
+      ],
+      [
+        "not",
+        15650
+      ],
+      [
+        "very",
+        15197
+      ],
+      [
+        "great",
+        14310
+      ],
+      [
+        "fun",
+        13220
+      ],
+      [
+        "kids",
+        13122
+      ],
+      [
+        "would",
+        12929
+      ],
+      [
+        "one",
+        12197
+      ],
+      [
+        "little",
+        11785
+      ],
+      [
+        "really",
+        11743
+      ],
+      [
+        "set",
+        10900
+      ],
+      [
+        "good",
+        10710
+      ],
+      [
+        "love",
+        10194
+      ],
+      [
+        "nice",
+        9681
+      ],
+      [
+        "well",
+        9087
+      ],
+      [
+        "play",
+        8933
+      ],
+      [
+        "get",
+        7947
+      ],
+      [
+        "old",
+        7836
+      ],
+      [
+        "make",
+        7621
+      ],
+      [
+        "also",
+        7390
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "year old",
+        5254
+      ],
+      [
+        "would recommend",
+        2763
+      ],
+      [
+        "well made",
+        1999
+      ],
+      [
+        "kids love",
+        1576
+      ],
+      [
+        "very nice",
+        1523
+      ],
+      [
+        "really like",
+        1453
+      ],
+      [
+        "put together",
+        1396
+      ],
+      [
+        "lot fun",
+        1320
+      ],
+      [
+        "nice gift",
+        1271
+      ],
+      [
+        "very cute",
+        1148
+      ],
+      [
+        "daughter loves",
+        1056
+      ],
+      [
+        "would also",
+        1045
+      ],
+      [
+        "also make",
+        992
+      ],
+      [
+        "very happy",
+        989
+      ],
+      [
+        "great gift",
+        957
+      ],
+      [
+        "would make",
+        956
+      ],
+      [
+        "good quality",
+        944
+      ],
+      [
+        "feel like",
+        940
+      ],
+      [
+        "looks like",
+        937
+      ],
+      [
+        "highly recommend",
+        928
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "would also make",
+        947
+      ],
+      [
+        "make nice gift",
+        852
+      ],
+      [
+        "gift would recommend",
+        716
+      ],
+      [
+        "nice gift would",
+        686
+      ],
+      [
+        "also make nice",
+        623
+      ],
+      [
+        "kept children interest",
+        593
+      ],
+      [
+        "children interest would",
+        593
+      ],
+      [
+        "interest would also",
+        592
+      ],
+      [
+        "feel like good",
+        568
+      ],
+      [
+        "good child development",
+        567
+      ],
+      [
+        "like good child",
+        565
+      ],
+      [
+        "child development kept",
+        565
+      ],
+      [
+        "development kept children",
+        565
+      ],
+      [
+        "year old loves",
+        437
+      ],
+      [
+        "year old daughter",
+        421
+      ],
+      [
+        "would much prefer",
+        372
+      ],
+      [
+        "much prefer something",
+        370
+      ],
+      [
+        "prefer something watching",
+        369
+      ],
+      [
+        "something watching something",
+        369
+      ],
+      [
+        "good way keep",
+        350
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        448,
+        483,
+        9667
+      ],
+      "fun": [
+        465,
+        1862,
+        9632
+      ],
+      "recommended_age": [
+        597,
+        1711,
+        13115
+      ],
+      "material": [
+        352,
+        475,
+        3628
+      ],
+      "safety": [
+        51,
+        86,
+        847
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          32,
+          93,
+          409
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            175
+          ],
+          [
+            "fun",
+            127
+          ],
+          [
+            "quality",
+            117
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          37,
+          92,
+          378
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            164
+          ],
+          [
+            "fun",
+            149
+          ],
+          [
+            "quality",
+            113
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          25,
+          102,
+          379
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            160
+          ],
+          [
+            "fun",
+            122
+          ],
+          [
+            "quality",
+            108
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          46,
+          89,
+          399
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            154
+          ],
+          [
+            "fun",
+            119
+          ],
+          [
+            "quality",
+            115
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          43,
+          102,
+          465
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            214
+          ],
+          [
+            "fun",
+            158
+          ],
+          [
+            "quality",
+            151
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          23,
+          84,
+          436
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            183
+          ],
+          [
+            "fun",
+            122
+          ],
+          [
+            "quality",
+            106
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          38,
+          98,
+          498
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            221
+          ],
+          [
+            "fun",
+            167
+          ],
+          [
+            "quality",
+            146
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          41,
+          104,
+          524
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            257
+          ],
+          [
+            "fun",
+            221
+          ],
+          [
+            "quality",
+            182
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          53,
+          143,
+          530
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            210
+          ],
+          [
+            "quality",
+            188
+          ],
+          [
+            "fun",
+            160
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          35,
+          151,
+          534
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            220
+          ],
+          [
+            "quality",
+            182
+          ],
+          [
+            "fun",
+            176
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          15,
+          72,
+          330
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            156
+          ],
+          [
+            "quality",
+            115
+          ],
+          [
+            "fun",
+            95
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          15,
+          63,
+          326
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            151
+          ],
+          [
+            "fun",
+            131
+          ],
+          [
+            "quality",
+            114
+          ]
+        ]
+      }
+    ]
+  },
+  "I2_250k": {
+    "category": "Toys_and_Games",
+    "total_reviews": 250000,
+    "sentiment_counts": [
+      16032,
+      63878,
+      170090
+    ],
+    "confusion_matrix": [
+      [
+        7838,
+        7465,
+        6045
+      ],
+      [
+        2971,
+        5895,
+        8571
+      ],
+      [
+        5223,
+        50518,
+        155474
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.6768,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.4889,
+          "recall": 0.3672,
+          "f1": 0.4194,
+          "support": 21348
+        },
+        "Neutral": {
+          "precision": 0.0923,
+          "recall": 0.3381,
+          "f1": 0.145,
+          "support": 17437
+        },
+        "Positiva": {
+          "precision": 0.9141,
+          "recall": 0.7361,
+          "f1": 0.8155,
+          "support": 211215
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "not",
+        63026
+      ],
+      [
+        "great",
+        62812
+      ],
+      [
+        "very",
+        52665
+      ],
+      [
+        "one",
+        46991
+      ],
+      [
+        "like",
+        44605
+      ],
+      [
+        "fun",
+        42202
+      ],
+      [
+        "little",
+        40971
+      ],
+      [
+        "love",
+        40574
+      ],
+      [
+        "old",
+        39264
+      ],
+      [
+        "kids",
+        37165
+      ],
+      [
+        "would",
+        35873
+      ],
+      [
+        "loves",
+        35507
+      ],
+      [
+        "good",
+        33912
+      ],
+      [
+        "really",
+        33304
+      ],
+      [
+        "well",
+        32987
+      ],
+      [
+        "year",
+        31634
+      ],
+      [
+        "set",
+        30726
+      ],
+      [
+        "play",
+        30026
+      ],
+      [
+        "game",
+        28426
+      ],
+      [
+        "get",
+        27275
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "year old",
+        26600
+      ],
+      [
+        "well made",
+        7615
+      ],
+      [
+        "put together",
+        5399
+      ],
+      [
+        "kids love",
+        5337
+      ],
+      [
+        "daughter loves",
+        4672
+      ],
+      [
+        "son loves",
+        4324
+      ],
+      [
+        "would recommend",
+        4252
+      ],
+      [
+        "good quality",
+        4240
+      ],
+      [
+        "very cute",
+        4059
+      ],
+      [
+        "yr old",
+        3678
+      ],
+      [
+        "old loves",
+        3656
+      ],
+      [
+        "highly recommend",
+        3568
+      ],
+      [
+        "very well",
+        3520
+      ],
+      [
+        "very nice",
+        3468
+      ],
+      [
+        "great gift",
+        3363
+      ],
+      [
+        "month old",
+        2926
+      ],
+      [
+        "much fun",
+        2900
+      ],
+      [
+        "grandson loves",
+        2894
+      ],
+      [
+        "very happy",
+        2816
+      ],
+      [
+        "super cute",
+        2804
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "year old loves",
+        2589
+      ],
+      [
+        "year old son",
+        1887
+      ],
+      [
+        "year old grandson",
+        1878
+      ],
+      [
+        "year old daughter",
+        1718
+      ],
+      [
+        "year old granddaughter",
+        1371
+      ],
+      [
+        "very well made",
+        1321
+      ],
+      [
+        "bought year old",
+        1256
+      ],
+      [
+        "two year old",
+        1223
+      ],
+      [
+        "gift year old",
+        1085
+      ],
+      [
+        "easy put together",
+        1052
+      ],
+      [
+        "would also make",
+        972
+      ],
+      [
+        "three year old",
+        968
+      ],
+      [
+        "make nice gift",
+        883
+      ],
+      [
+        "one year old",
+        770
+      ],
+      [
+        "four year old",
+        756
+      ],
+      [
+        "old grandson loves",
+        726
+      ],
+      [
+        "gift would recommend",
+        722
+      ],
+      [
+        "nice gift would",
+        686
+      ],
+      [
+        "would highly recommend",
+        646
+      ],
+      [
+        "also make nice",
+        625
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        2428,
+        2748,
+        35024
+      ],
+      "fun": [
+        2001,
+        10180,
+        30223
+      ],
+      "recommended_age": [
+        3135,
+        9885,
+        47811
+      ],
+      "material": [
+        1920,
+        2222,
+        12625
+      ],
+      "safety": [
+        227,
+        417,
+        2761
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          138,
+          468,
+          1340
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            473
+          ],
+          [
+            "fun",
+            347
+          ],
+          [
+            "quality",
+            324
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          129,
+          476,
+          1198
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            428
+          ],
+          [
+            "fun",
+            356
+          ],
+          [
+            "quality",
+            309
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          141,
+          442,
+          1255
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            452
+          ],
+          [
+            "quality",
+            325
+          ],
+          [
+            "fun",
+            305
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          151,
+          501,
+          1396
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            492
+          ],
+          [
+            "fun",
+            351
+          ],
+          [
+            "quality",
+            339
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          170,
+          521,
+          1564
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            596
+          ],
+          [
+            "quality",
+            438
+          ],
+          [
+            "fun",
+            425
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          129,
+          460,
+          1329
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            469
+          ],
+          [
+            "quality",
+            370
+          ],
+          [
+            "fun",
+            335
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          154,
+          512,
+          1714
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            650
+          ],
+          [
+            "quality",
+            490
+          ],
+          [
+            "fun",
+            429
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          189,
+          552,
+          1943
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            766
+          ],
+          [
+            "fun",
+            592
+          ],
+          [
+            "quality",
+            580
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          283,
+          779,
+          2408
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            876
+          ],
+          [
+            "quality",
+            675
+          ],
+          [
+            "fun",
+            622
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          214,
+          808,
+          2408
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            841
+          ],
+          [
+            "fun",
+            657
+          ],
+          [
+            "quality",
+            648
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          139,
+          438,
+          1504
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            528
+          ],
+          [
+            "quality",
+            447
+          ],
+          [
+            "fun",
+            387
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          99,
+          326,
+          1114
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            451
+          ],
+          [
+            "fun",
+            363
+          ],
+          [
+            "quality",
+            330
+          ]
+        ]
+      }
+    ]
+  },
+  "I3_1M": {
+    "category": "Toys_and_Games",
+    "total_reviews": 1000000,
+    "sentiment_counts": [
+      69011,
+      274536,
+      656453
+    ],
+    "confusion_matrix": [
+      [
+        36311,
+        35934,
+        26281
+      ],
+      [
+        11881,
+        25059,
+        32639
+      ],
+      [
+        20819,
+        213543,
+        597533
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.6589,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.5262,
+          "recall": 0.3685,
+          "f1": 0.4335,
+          "support": 98526
+        },
+        "Neutral": {
+          "precision": 0.0913,
+          "recall": 0.3602,
+          "f1": 0.1456,
+          "support": 69579
+        },
+        "Positiva": {
+          "precision": 0.9102,
+          "recall": 0.7183,
+          "f1": 0.8029,
+          "support": 831895
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "great",
+        231069
+      ],
+      [
+        "not",
+        225084
+      ],
+      [
+        "very",
+        185016
+      ],
+      [
+        "one",
+        161343
+      ],
+      [
+        "love",
+        144972
+      ],
+      [
+        "old",
+        139731
+      ],
+      [
+        "like",
+        138338
+      ],
+      [
+        "fun",
+        137052
+      ],
+      [
+        "loves",
+        133282
+      ],
+      [
+        "little",
+        128843
+      ],
+      [
+        "good",
+        120018
+      ],
+      [
+        "kids",
+        117199
+      ],
+      [
+        "would",
+        113444
+      ],
+      [
+        "well",
+        111278
+      ],
+      [
+        "year",
+        110922
+      ],
+      [
+        "really",
+        100429
+      ],
+      [
+        "game",
+        99938
+      ],
+      [
+        "play",
+        94390
+      ],
+      [
+        "get",
+        91401
+      ],
+      [
+        "gift",
+        89769
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "year old",
+        93543
+      ],
+      [
+        "well made",
+        24679
+      ],
+      [
+        "put together",
+        18554
+      ],
+      [
+        "kids love",
+        18215
+      ],
+      [
+        "daughter loves",
+        17155
+      ],
+      [
+        "good quality",
+        16619
+      ],
+      [
+        "son loves",
+        16541
+      ],
+      [
+        "yr old",
+        14355
+      ],
+      [
+        "very cute",
+        13736
+      ],
+      [
+        "old loves",
+        13279
+      ],
+      [
+        "very well",
+        12831
+      ],
+      [
+        "highly recommend",
+        12696
+      ],
+      [
+        "grandson loves",
+        11802
+      ],
+      [
+        "great gift",
+        11637
+      ],
+      [
+        "very nice",
+        10557
+      ],
+      [
+        "month old",
+        10401
+      ],
+      [
+        "great quality",
+        10226
+      ],
+      [
+        "old grandson",
+        10164
+      ],
+      [
+        "would recommend",
+        10116
+      ],
+      [
+        "super cute",
+        9936
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "year old loves",
+        9383
+      ],
+      [
+        "year old grandson",
+        7407
+      ],
+      [
+        "year old son",
+        6354
+      ],
+      [
+        "year old daughter",
+        5477
+      ],
+      [
+        "year old granddaughter",
+        5134
+      ],
+      [
+        "bought year old",
+        4858
+      ],
+      [
+        "very well made",
+        4602
+      ],
+      [
+        "gift year old",
+        4163
+      ],
+      [
+        "two year old",
+        4046
+      ],
+      [
+        "easy put together",
+        3734
+      ],
+      [
+        "three year old",
+        3083
+      ],
+      [
+        "one year old",
+        2876
+      ],
+      [
+        "old grandson loves",
+        2754
+      ],
+      [
+        "four year old",
+        2494
+      ],
+      [
+        "year old nephew",
+        2288
+      ],
+      [
+        "year old niece",
+        2209
+      ],
+      [
+        "got year old",
+        2187
+      ],
+      [
+        "year old loved",
+        2086
+      ],
+      [
+        "would not recommend",
+        2085
+      ],
+      [
+        "old son loves",
+        2063
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        10191,
+        10934,
+        121917
+      ],
+      "fun": [
+        7165,
+        39645,
+        96664
+      ],
+      "recommended_age": [
+        11474,
+        38440,
+        159173
+      ],
+      "material": [
+        7508,
+        8480,
+        40576
+      ],
+      "safety": [
+        880,
+        1571,
+        8944
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          678,
+          2312,
+          5223
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1648
+          ],
+          [
+            "quality",
+            1267
+          ],
+          [
+            "fun",
+            1142
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          695,
+          2214,
+          4928
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1551
+          ],
+          [
+            "quality",
+            1192
+          ],
+          [
+            "fun",
+            1092
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          639,
+          2066,
+          4986
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1554
+          ],
+          [
+            "quality",
+            1233
+          ],
+          [
+            "fun",
+            1075
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          779,
+          2463,
+          5869
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1876
+          ],
+          [
+            "quality",
+            1369
+          ],
+          [
+            "fun",
+            1293
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          799,
+          2520,
+          6219
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            2085
+          ],
+          [
+            "quality",
+            1548
+          ],
+          [
+            "fun",
+            1438
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          665,
+          2210,
+          5404
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1663
+          ],
+          [
+            "quality",
+            1336
+          ],
+          [
+            "fun",
+            1194
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          739,
+          2527,
+          6789
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            2306
+          ],
+          [
+            "quality",
+            1781
+          ],
+          [
+            "fun",
+            1558
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          801,
+          2609,
+          7708
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            2721
+          ],
+          [
+            "quality",
+            2161
+          ],
+          [
+            "fun",
+            1988
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          1349,
+          4151,
+          10145
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            3474
+          ],
+          [
+            "quality",
+            2607
+          ],
+          [
+            "fun",
+            2443
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          1135,
+          4223,
+          10305
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            3639
+          ],
+          [
+            "quality",
+            2594
+          ],
+          [
+            "fun",
+            2569
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          703,
+          2279,
+          5978
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            2016
+          ],
+          [
+            "quality",
+            1572
+          ],
+          [
+            "fun",
+            1512
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          477,
+          1580,
+          4496
+        ],
+        "top_aspects": [
+          [
+            "recommended_age",
+            1530
+          ],
+          [
+            "quality",
+            1160
+          ],
+          [
+            "fun",
+            1131
+          ]
+        ]
+      }
+    ]
+  }
+}

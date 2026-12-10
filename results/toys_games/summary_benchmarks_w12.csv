@@ -1,0 +1,7 @@
+instance,strategy,workers,mean_total_s,std_total_s,speedup,efficiency
+I1_50k,multiprocessing,12,2.1616,0.1498,1.7985,0.1499
+I1_50k,mpi,12,1.1644,0.1229,3.3389,0.2782
+I2_250k,multiprocessing,12,8.5513,0.3087,2.4347,0.2029
+I2_250k,mpi,12,4.7183,0.2462,4.4125,0.3677
+I3_1M,multiprocessing,12,33.4031,1.1944,3.1395,0.2616
+I3_1M,mpi,12,18.6396,1.5193,5.6261,0.4688

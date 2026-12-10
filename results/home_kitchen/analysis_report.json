@@ -1,0 +1,1766 @@
+{
+  "I1_50k": {
+    "category": "Home_and_Kitchen",
+    "total_reviews": 50000,
+    "sentiment_counts": [
+      3480,
+      8667,
+      37853
+    ],
+    "confusion_matrix": [
+      [
+        1698,
+        1542,
+        1548
+      ],
+      [
+        566,
+        981,
+        1958
+      ],
+      [
+        1216,
+        6144,
+        34347
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.7405,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.4879,
+          "recall": 0.3546,
+          "f1": 0.4107,
+          "support": 4788
+        },
+        "Neutral": {
+          "precision": 0.1132,
+          "recall": 0.2799,
+          "f1": 0.1612,
+          "support": 3505
+        },
+        "Positiva": {
+          "precision": 0.9074,
+          "recall": 0.8235,
+          "f1": 0.8634,
+          "support": 41707
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "not",
+        22717
+      ],
+      [
+        "very",
+        15390
+      ],
+      [
+        "one",
+        15094
+      ],
+      [
+        "like",
+        13082
+      ],
+      [
+        "use",
+        12960
+      ],
+      [
+        "great",
+        12615
+      ],
+      [
+        "well",
+        10110
+      ],
+      [
+        "good",
+        9977
+      ],
+      [
+        "love",
+        9319
+      ],
+      [
+        "easy",
+        8825
+      ],
+      [
+        "would",
+        8787
+      ],
+      [
+        "nice",
+        8703
+      ],
+      [
+        "no",
+        7088
+      ],
+      [
+        "really",
+        6541
+      ],
+      [
+        "get",
+        6367
+      ],
+      [
+        "little",
+        6296
+      ],
+      [
+        "time",
+        6179
+      ],
+      [
+        "also",
+        5851
+      ],
+      [
+        "perfect",
+        5796
+      ],
+      [
+        "set",
+        5663
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "well made",
+        1500
+      ],
+      [
+        "easy clean",
+        1413
+      ],
+      [
+        "easy use",
+        1308
+      ],
+      [
+        "very nice",
+        1286
+      ],
+      [
+        "highly recommend",
+        1117
+      ],
+      [
+        "works great",
+        1028
+      ],
+      [
+        "very well",
+        1019
+      ],
+      [
+        "asin b",
+        966
+      ],
+      [
+        "very happy",
+        899
+      ],
+      [
+        "good quality",
+        819
+      ],
+      [
+        "very easy",
+        812
+      ],
+      [
+        "really like",
+        812
+      ],
+      [
+        "works well",
+        808
+      ],
+      [
+        "put together",
+        765
+      ],
+      [
+        "stainless steel",
+        756
+      ],
+      [
+        "would not",
+        691
+      ],
+      [
+        "very good",
+        632
+      ],
+      [
+        "not sure",
+        632
+      ],
+      [
+        "long time",
+        614
+      ],
+      [
+        "looks like",
+        602
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "never hesitate update",
+        561
+      ],
+      [
+        "update reviews new",
+        556
+      ],
+      [
+        "hesitate update reviews",
+        549
+      ],
+      [
+        "reviews new info",
+        544
+      ],
+      [
+        "new info seem",
+        544
+      ],
+      [
+        "info seem useful",
+        543
+      ],
+      [
+        "easy put together",
+        296
+      ],
+      [
+        "review hope information",
+        296
+      ],
+      [
+        "hope information provided",
+        296
+      ],
+      [
+        "decision little easier",
+        295
+      ],
+      [
+        "time read review",
+        288
+      ],
+      [
+        "read review hope",
+        288
+      ],
+      [
+        "taking time read",
+        287
+      ],
+      [
+        "thanks much taking",
+        285
+      ],
+      [
+        "much taking time",
+        285
+      ],
+      [
+        "information provided makes",
+        276
+      ],
+      [
+        "provided makes decision",
+        276
+      ],
+      [
+        "makes decision little",
+        275
+      ],
+      [
+        "very well made",
+        229
+      ],
+      [
+        "decision stay safe",
+        218
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        348,
+        416,
+        5147
+      ],
+      "price": [
+        752,
+        587,
+        6014
+      ],
+      "material": [
+        627,
+        646,
+        5809
+      ],
+      "ease_of_use": [
+        3,
+        4,
+        39
+      ],
+      "durability": [
+        544,
+        346,
+        4141
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          40,
+          113,
+          447
+        ],
+        "top_aspects": [
+          [
+            "price",
+            102
+          ],
+          [
+            "material",
+            98
+          ],
+          [
+            "durability",
+            71
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          55,
+          106,
+          456
+        ],
+        "top_aspects": [
+          [
+            "price",
+            98
+          ],
+          [
+            "material",
+            96
+          ],
+          [
+            "durability",
+            68
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          58,
+          98,
+          440
+        ],
+        "top_aspects": [
+          [
+            "material",
+            95
+          ],
+          [
+            "price",
+            94
+          ],
+          [
+            "quality",
+            76
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          52,
+          107,
+          470
+        ],
+        "top_aspects": [
+          [
+            "price",
+            100
+          ],
+          [
+            "material",
+            87
+          ],
+          [
+            "durability",
+            78
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          59,
+          118,
+          575
+        ],
+        "top_aspects": [
+          [
+            "price",
+            144
+          ],
+          [
+            "material",
+            138
+          ],
+          [
+            "quality",
+            87
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          39,
+          114,
+          493
+        ],
+        "top_aspects": [
+          [
+            "price",
+            101
+          ],
+          [
+            "material",
+            83
+          ],
+          [
+            "quality",
+            78
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          39,
+          96,
+          455
+        ],
+        "top_aspects": [
+          [
+            "price",
+            95
+          ],
+          [
+            "material",
+            87
+          ],
+          [
+            "quality",
+            78
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          53,
+          115,
+          425
+        ],
+        "top_aspects": [
+          [
+            "price",
+            101
+          ],
+          [
+            "quality",
+            94
+          ],
+          [
+            "material",
+            92
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          58,
+          129,
+          541
+        ],
+        "top_aspects": [
+          [
+            "price",
+            119
+          ],
+          [
+            "quality",
+            106
+          ],
+          [
+            "material",
+            101
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          41,
+          131,
+          479
+        ],
+        "top_aspects": [
+          [
+            "price",
+            89
+          ],
+          [
+            "material",
+            82
+          ],
+          [
+            "quality",
+            76
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          35,
+          104,
+          353
+        ],
+        "top_aspects": [
+          [
+            "price",
+            68
+          ],
+          [
+            "quality",
+            56
+          ],
+          [
+            "material",
+            55
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          31,
+          60,
+          253
+        ],
+        "top_aspects": [
+          [
+            "quality",
+            50
+          ],
+          [
+            "price",
+            36
+          ],
+          [
+            "material",
+            35
+          ]
+        ]
+      }
+    ]
+  },
+  "I2_250k": {
+    "category": "Home_and_Kitchen",
+    "total_reviews": 250000,
+    "sentiment_counts": [
+      16863,
+      43261,
+      189876
+    ],
+    "confusion_matrix": [
+      [
+        8241,
+        7652,
+        7682
+      ],
+      [
+        2717,
+        5152,
+        9761
+      ],
+      [
+        5905,
+        30457,
+        172433
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.7433,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.4887,
+          "recall": 0.3496,
+          "f1": 0.4076,
+          "support": 23575
+        },
+        "Neutral": {
+          "precision": 0.1191,
+          "recall": 0.2922,
+          "f1": 0.1692,
+          "support": 17630
+        },
+        "Positiva": {
+          "precision": 0.9081,
+          "recall": 0.8258,
+          "f1": 0.865,
+          "support": 208795
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "not",
+        99721
+      ],
+      [
+        "very",
+        78116
+      ],
+      [
+        "great",
+        65094
+      ],
+      [
+        "one",
+        64398
+      ],
+      [
+        "like",
+        63663
+      ],
+      [
+        "use",
+        59839
+      ],
+      [
+        "well",
+        52568
+      ],
+      [
+        "good",
+        46037
+      ],
+      [
+        "easy",
+        45450
+      ],
+      [
+        "nice",
+        45448
+      ],
+      [
+        "love",
+        44907
+      ],
+      [
+        "would",
+        43720
+      ],
+      [
+        "really",
+        36011
+      ],
+      [
+        "get",
+        31883
+      ],
+      [
+        "no",
+        31458
+      ],
+      [
+        "little",
+        28876
+      ],
+      [
+        "perfect",
+        27637
+      ],
+      [
+        "time",
+        27502
+      ],
+      [
+        "made",
+        27260
+      ],
+      [
+        "also",
+        27218
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "well made",
+        8858
+      ],
+      [
+        "easy use",
+        7123
+      ],
+      [
+        "easy clean",
+        7113
+      ],
+      [
+        "very nice",
+        7055
+      ],
+      [
+        "very well",
+        5857
+      ],
+      [
+        "works great",
+        5507
+      ],
+      [
+        "highly recommend",
+        5036
+      ],
+      [
+        "very happy",
+        4297
+      ],
+      [
+        "good quality",
+        4277
+      ],
+      [
+        "put together",
+        4257
+      ],
+      [
+        "really like",
+        4204
+      ],
+      [
+        "works well",
+        3978
+      ],
+      [
+        "very easy",
+        3955
+      ],
+      [
+        "looks great",
+        3479
+      ],
+      [
+        "stainless steel",
+        3426
+      ],
+      [
+        "very sturdy",
+        3276
+      ],
+      [
+        "would recommend",
+        3223
+      ],
+      [
+        "very good",
+        3149
+      ],
+      [
+        "not sure",
+        3123
+      ],
+      [
+        "would not",
+        3100
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "easy put together",
+        1662
+      ],
+      [
+        "very well made",
+        1604
+      ],
+      [
+        "very happy purchase",
+        791
+      ],
+      [
+        "very easy use",
+        784
+      ],
+      [
+        "last long time",
+        698
+      ],
+      [
+        "works very well",
+        685
+      ],
+      [
+        "would definitely recommend",
+        682
+      ],
+      [
+        "would highly recommend",
+        649
+      ],
+      [
+        "very easy clean",
+        633
+      ],
+      [
+        "found review honest",
+        583
+      ],
+      [
+        "review honest helpful",
+        582
+      ],
+      [
+        "trust found review",
+        581
+      ],
+      [
+        "never hesitate update",
+        561
+      ],
+      [
+        "would not recommend",
+        556
+      ],
+      [
+        "update reviews new",
+        556
+      ],
+      [
+        "hesitate update reviews",
+        549
+      ],
+      [
+        "reviews new info",
+        544
+      ],
+      [
+        "new info seem",
+        544
+      ],
+      [
+        "info seem useful",
+        543
+      ],
+      [
+        "very good quality",
+        526
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        1631,
+        2099,
+        27353
+      ],
+      "price": [
+        3537,
+        3015,
+        27993
+      ],
+      "material": [
+        2937,
+        3407,
+        28923
+      ],
+      "ease_of_use": [
+        19,
+        18,
+        128
+      ],
+      "durability": [
+        2804,
+        1921,
+        23452
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          202,
+          524,
+          2132
+        ],
+        "top_aspects": [
+          [
+            "material",
+            391
+          ],
+          [
+            "price",
+            383
+          ],
+          [
+            "durability",
+            344
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          225,
+          504,
+          2216
+        ],
+        "top_aspects": [
+          [
+            "material",
+            441
+          ],
+          [
+            "price",
+            402
+          ],
+          [
+            "quality",
+            345
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          218,
+          454,
+          2047
+        ],
+        "top_aspects": [
+          [
+            "material",
+            393
+          ],
+          [
+            "price",
+            393
+          ],
+          [
+            "durability",
+            338
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          255,
+          545,
+          2469
+        ],
+        "top_aspects": [
+          [
+            "material",
+            461
+          ],
+          [
+            "durability",
+            444
+          ],
+          [
+            "price",
+            424
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          281,
+          577,
+          2708
+        ],
+        "top_aspects": [
+          [
+            "material",
+            570
+          ],
+          [
+            "price",
+            527
+          ],
+          [
+            "durability",
+            414
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          221,
+          523,
+          2347
+        ],
+        "top_aspects": [
+          [
+            "material",
+            469
+          ],
+          [
+            "price",
+            428
+          ],
+          [
+            "quality",
+            397
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          242,
+          576,
+          2827
+        ],
+        "top_aspects": [
+          [
+            "material",
+            575
+          ],
+          [
+            "quality",
+            498
+          ],
+          [
+            "price",
+            467
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          282,
+          564,
+          3257
+        ],
+        "top_aspects": [
+          [
+            "material",
+            711
+          ],
+          [
+            "quality",
+            626
+          ],
+          [
+            "price",
+            603
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          267,
+          663,
+          3287
+        ],
+        "top_aspects": [
+          [
+            "material",
+            665
+          ],
+          [
+            "price",
+            607
+          ],
+          [
+            "quality",
+            582
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          244,
+          627,
+          3068
+        ],
+        "top_aspects": [
+          [
+            "material",
+            636
+          ],
+          [
+            "quality",
+            598
+          ],
+          [
+            "price",
+            559
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          213,
+          507,
+          2413
+        ],
+        "top_aspects": [
+          [
+            "material",
+            493
+          ],
+          [
+            "price",
+            450
+          ],
+          [
+            "quality",
+            439
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          134,
+          300,
+          1504
+        ],
+        "top_aspects": [
+          [
+            "material",
+            333
+          ],
+          [
+            "quality",
+            307
+          ],
+          [
+            "price",
+            285
+          ]
+        ]
+      }
+    ]
+  },
+  "I3_1M": {
+    "category": "Home_and_Kitchen",
+    "total_reviews": 1000000,
+    "sentiment_counts": [
+      72906,
+      188893,
+      738201
+    ],
+    "confusion_matrix": [
+      [
+        37387,
+        34348,
+        32968
+      ],
+      [
+        11335,
+        21948,
+        37532
+      ],
+      [
+        24184,
+        132597,
+        667701
+      ]
+    ],
+    "classifier_metrics": {
+      "accuracy": 0.727,
+      "per_class": {
+        "Negativa": {
+          "precision": 0.5128,
+          "recall": 0.3571,
+          "f1": 0.421,
+          "support": 104703
+        },
+        "Neutral": {
+          "precision": 0.1162,
+          "recall": 0.3099,
+          "f1": 0.169,
+          "support": 70815
+        },
+        "Positiva": {
+          "precision": 0.9045,
+          "recall": 0.8098,
+          "f1": 0.8546,
+          "support": 824482
+        }
+      }
+    },
+    "top_20_unigrams": [
+      [
+        "not",
+        328826
+      ],
+      [
+        "very",
+        271254
+      ],
+      [
+        "great",
+        247454
+      ],
+      [
+        "one",
+        216468
+      ],
+      [
+        "use",
+        198370
+      ],
+      [
+        "like",
+        196775
+      ],
+      [
+        "well",
+        172337
+      ],
+      [
+        "love",
+        171331
+      ],
+      [
+        "easy",
+        153630
+      ],
+      [
+        "good",
+        152027
+      ],
+      [
+        "would",
+        143741
+      ],
+      [
+        "nice",
+        139000
+      ],
+      [
+        "really",
+        115046
+      ],
+      [
+        "no",
+        106651
+      ],
+      [
+        "get",
+        105017
+      ],
+      [
+        "perfect",
+        100991
+      ],
+      [
+        "little",
+        97273
+      ],
+      [
+        "time",
+        94333
+      ],
+      [
+        "quality",
+        90639
+      ],
+      [
+        "made",
+        90360
+      ]
+    ],
+    "top_20_bigrams": [
+      [
+        "well made",
+        28593
+      ],
+      [
+        "easy use",
+        26013
+      ],
+      [
+        "easy clean",
+        24727
+      ],
+      [
+        "works great",
+        23202
+      ],
+      [
+        "very nice",
+        23192
+      ],
+      [
+        "very well",
+        20721
+      ],
+      [
+        "highly recommend",
+        17818
+      ],
+      [
+        "good quality",
+        16942
+      ],
+      [
+        "very happy",
+        16026
+      ],
+      [
+        "put together",
+        15600
+      ],
+      [
+        "works well",
+        14478
+      ],
+      [
+        "very easy",
+        14287
+      ],
+      [
+        "really like",
+        13250
+      ],
+      [
+        "looks great",
+        13230
+      ],
+      [
+        "great product",
+        12570
+      ],
+      [
+        "very sturdy",
+        12315
+      ],
+      [
+        "would not",
+        11109
+      ],
+      [
+        "very good",
+        10707
+      ],
+      [
+        "perfect size",
+        10425
+      ],
+      [
+        "would recommend",
+        10332
+      ]
+    ],
+    "top_20_trigrams": [
+      [
+        "easy put together",
+        6409
+      ],
+      [
+        "very well made",
+        5424
+      ],
+      [
+        "very happy purchase",
+        3716
+      ],
+      [
+        "very easy use",
+        2968
+      ],
+      [
+        "works very well",
+        2730
+      ],
+      [
+        "would definitely recommend",
+        2543
+      ],
+      [
+        "would highly recommend",
+        2399
+      ],
+      [
+        "would not recommend",
+        2324
+      ],
+      [
+        "very easy clean",
+        2306
+      ],
+      [
+        "last long time",
+        2299
+      ],
+      [
+        "love love love",
+        2291
+      ],
+      [
+        "easy use clean",
+        2109
+      ],
+      [
+        "very good quality",
+        1997
+      ],
+      [
+        "easy use easy",
+        1829
+      ],
+      [
+        "sturdy well made",
+        1562
+      ],
+      [
+        "use easy clean",
+        1543
+      ],
+      [
+        "worth every penny",
+        1507
+      ],
+      [
+        "hard boiled eggs",
+        1473
+      ],
+      [
+        "very easy assemble",
+        1390
+      ],
+      [
+        "very pleased purchase",
+        1374
+      ]
+    ],
+    "aspect_sentiments": {
+      "quality": [
+        6990,
+        8796,
+        95408
+      ],
+      "price": [
+        14992,
+        12654,
+        103825
+      ],
+      "material": [
+        11848,
+        13482,
+        87521
+      ],
+      "ease_of_use": [
+        48,
+        65,
+        406
+      ],
+      "durability": [
+        12490,
+        8069,
+        81699
+      ]
+    },
+    "trends_sample_last_12": [
+      {
+        "period": "2022-04",
+        "sentiments": [
+          774,
+          1920,
+          6879
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1227
+          ],
+          [
+            "material",
+            1118
+          ],
+          [
+            "durability",
+            1111
+          ]
+        ]
+      },
+      {
+        "period": "2022-05",
+        "sentiments": [
+          855,
+          1890,
+          6637
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1187
+          ],
+          [
+            "material",
+            1120
+          ],
+          [
+            "durability",
+            1034
+          ]
+        ]
+      },
+      {
+        "period": "2022-06",
+        "sentiments": [
+          765,
+          1710,
+          6461
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1208
+          ],
+          [
+            "material",
+            1061
+          ],
+          [
+            "durability",
+            994
+          ]
+        ]
+      },
+      {
+        "period": "2022-07",
+        "sentiments": [
+          893,
+          2095,
+          7729
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1277
+          ],
+          [
+            "durability",
+            1263
+          ],
+          [
+            "material",
+            1257
+          ]
+        ]
+      },
+      {
+        "period": "2022-08",
+        "sentiments": [
+          1006,
+          2126,
+          8365
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1554
+          ],
+          [
+            "material",
+            1449
+          ],
+          [
+            "durability",
+            1292
+          ]
+        ]
+      },
+      {
+        "period": "2022-09",
+        "sentiments": [
+          856,
+          2000,
+          7567
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1360
+          ],
+          [
+            "material",
+            1319
+          ],
+          [
+            "durability",
+            1205
+          ]
+        ]
+      },
+      {
+        "period": "2022-10",
+        "sentiments": [
+          917,
+          2067,
+          8744
+        ],
+        "top_aspects": [
+          [
+            "material",
+            1643
+          ],
+          [
+            "price",
+            1511
+          ],
+          [
+            "quality",
+            1436
+          ]
+        ]
+      },
+      {
+        "period": "2022-11",
+        "sentiments": [
+          985,
+          2136,
+          9548
+        ],
+        "top_aspects": [
+          [
+            "material",
+            1857
+          ],
+          [
+            "price",
+            1847
+          ],
+          [
+            "quality",
+            1604
+          ]
+        ]
+      },
+      {
+        "period": "2022-12",
+        "sentiments": [
+          1086,
+          2668,
+          10691
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1969
+          ],
+          [
+            "material",
+            1875
+          ],
+          [
+            "durability",
+            1687
+          ]
+        ]
+      },
+      {
+        "period": "2023-01",
+        "sentiments": [
+          993,
+          2551,
+          10317
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1823
+          ],
+          [
+            "material",
+            1791
+          ],
+          [
+            "quality",
+            1642
+          ]
+        ]
+      },
+      {
+        "period": "2023-02",
+        "sentiments": [
+          820,
+          1909,
+          7493
+        ],
+        "top_aspects": [
+          [
+            "price",
+            1384
+          ],
+          [
+            "material",
+            1267
+          ],
+          [
+            "quality",
+            1216
+          ]
+        ]
+      },
+      {
+        "period": "2023-03",
+        "sentiments": [
+          522,
+          1223,
+          5080
+        ],
+        "top_aspects": [
+          [
+            "price",
+            938
+          ],
+          [
+            "material",
+            905
+          ],
+          [
+            "quality",
+            873
+          ]
+        ]
+      }
+    ]
+  }
+}
